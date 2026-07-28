@@ -1,0 +1,28 @@
+// Berikan Nama dan NIM masing-masing
+// Nama : Farhan naim djafar
+// NIM  : 20220140010
+
+
+//===========================SOAL TEORI==============================
+// Jawablah pada isian yang sudah disediakan
+
+// 1. Fitur C++ yang digunakan oleh tim pengembang untuk menyatukan berbagai tipe data berbeda ke dalam satu objek tunggal adalah 
+
+[ struct ].
+
+// 2. Struktur data linier berurutan yang diakses menggunakan indeks angka untuk menyimpan banyak objek sejenis dinamakan 
+
+[ array ].
+
+// 3. Modul tindakan yang hanya menjalankan tugas (seperti menampilkan data ke layar) tanpa menghasilkan nilai kembalian ke pemanggilnya menggunakan fungsi bertipe 
+
+[ void ].
+
+// 4. Struktur kontrol yang digunakan oleh sistem untuk memilih satu tindakan dari beberapa kemungkinan berdasarkan evaluasi kondisi bertingkat adalah 
+
+[ else if ].
+
+// 5. Kata kunci (keyword) wajib yang digunakan di dalam sebuah fungsi untuk mengirimkan kembali hasil kalkulasi data ke pemanggilnya adalah 
+
+[ return ].
+
